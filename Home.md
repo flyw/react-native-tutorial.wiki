@@ -1,25 +1,25 @@
 # 目录：
 
-[Prerequirement](http://git.joydata.com/base/react-native-tutorial/wikis/prerequirement)
+[Prerequirement](https://github.com/flyw/react-native-tutorial/wiki/Prerequirement)
 
-[安装](http://git.joydata.com/base/react-native-tutorial/wikis/Startup)
+[安装](https://github.com/flyw/react-native-tutorial/wiki/Startup)
 
-[ES5 => ES6](http://git.joydata.com/base/react-native-tutorial/wikis/From-ES5-To-ES6)
+[ES5 => ES6](https://github.com/flyw/react-native-tutorial/wiki/From-ES5-To-ES6)
 
-[ignite 模版](http://git.joydata.com/base/react-native-tutorial/wikis/ignite%20boilerplate)
+[ignite 模版](https://github.com/flyw/react-native-tutorial/wiki/ignite-Boilerplate)
 
-[组件](http://git.joydata.com/base/react-native-tutorial/wikis/Components)
+[组件](https://github.com/flyw/react-native-tutorial/wiki/Components)
 
-[生命周期](http://git.joydata.com/base/react-native-tutorial/wikis/Life-cycle)
+[生命周期](https://github.com/flyw/react-native-tutorial/wiki/Life-cycle)
 
-[样式](http://git.joydata.com/base/react-native-tutorial/wikis/Styles)
+[样式](https://github.com/flyw/react-native-tutorial/wiki/Styles)
 
-[NativeBase](http://git.joydata.com/base/react-native-tutorial/wikis/NativeBase)
+[NativeBase](https://github.com/flyw/react-native-tutorial/wiki/NativeBase)
 
-[图标](http://git.joydata.com/base/react-native-tutorial/wikis/react-native-vector-icons)
+[图标](https://github.com/flyw/react-native-tutorial/wiki/react-native-vector-icons)
 
-[React Navigation](http://git.joydata.com/base/react-native-tutorial/wikis/React%20Navigation)
+[React Navigation](https://github.com/flyw/react-native-tutorial/wiki/React%20Navigation)
 
-[Props And State](http://git.joydata.com/base/react-native-tutorial/wikis/props-and-state)
+[Props And State](https://github.com/flyw/react-native-tutorial/wiki/props-and-state)
 
-[Redux](http://git.joydata.com/base/react-native-tutorial/wikis/Redux)
+[Redux](https://github.com/flyw/react-native-tutorial/wiki/Redux)
