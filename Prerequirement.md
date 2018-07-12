@@ -1,6 +1,6 @@
 1. Ignite CLI
 
-    
+    ![Image](https://github.com/flyw/react-native-tutorial/raw/master/wiki/images/prerequirement-ignite-logo.png)
 
     > Ignite CLI 是一个命令行工具，可以用命令行生成 react native 的boilerplate 代码
 
