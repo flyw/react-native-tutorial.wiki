@@ -1,1 +1,1 @@
-![3-3-component-lifecycle](https://github.com/flyw/react-native-tutorial/raw/master/wiki/images/life-cycle-life-cycle.jpg)
+![image](https://github.com/flyw/react-native-tutorial/raw/master/wiki/images/life-cycle-life-cycle.jpg)
