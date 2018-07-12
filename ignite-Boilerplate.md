@@ -30,5 +30,5 @@ https://github.com/flyw/react-native-tutorial/tree/master/App/Containers
 
 > 可以创建的组件配型包含 
 
-![image](https://github.com/flyw/react-native-tutorial/raw/master/wiki/images/boilerplate-bash-ignite-gererate-demo.png)
+![image](https://github.com/flyw/react-native-tutorial/raw/master/wiki/images/boilerplate-bash-ignite-generate-demo.png)
 
