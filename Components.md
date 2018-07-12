@@ -22,7 +22,7 @@ Screen组件是 Contoller + View 的组合
 
 导入对应的组件
 
-```react
+```ts
 import React, { Component } from 'react'
 import { ScrollView, Text, KeyboardAvoidingView } from 'react-native'
 import { connect } from 'react-redux'
@@ -30,14 +30,14 @@ import { connect } from 'react-redux'
 
 对应的 Style 文件引用
 
-```react
+```ts
 // Styles
 import styles from './Styles/LoginScreenStyle'
 ```
 
 组件主体，其中 render() 方法中包含了View 的内容
 
-```react
+```ts
 class LoginScreen extends Component {
   render () {
     return (
@@ -53,7 +53,7 @@ class LoginScreen extends Component {
 
 mapStateToProps，是一个 redux 方法，用于建立组件跟 store 的 state 的映射关系
 
-```react
+```ts
 const mapStateToProps = (state) => {
   return {
   }
@@ -62,7 +62,7 @@ const mapStateToProps = (state) => {
 
 mapDispatchToProps，也是一个 redux 方法， 用于建立组件跟 store.dispatch 的映射关系
 
-```react
+```ts
 const mapDispatchToProps = (dispatch) => {
   return {
   }
@@ -71,6 +71,6 @@ const mapDispatchToProps = (dispatch) => {
 
 最后把这个class 注册为一个默认的方法，只有注册后其他程序才能使用import 方式调用。
 
-```react
+```ts
 export default connect(mapStateToProps, mapDispatchToProps)(LoginScreen)
 ```
