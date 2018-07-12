@@ -2,19 +2,19 @@
 
 ![image](https://github.com/flyw/react-native-tutorial/raw/master/wiki/images/boilerplate-root-tree.png)
 
-http://git.joydata.com/base/react-native-tutorial/tree/master
+https://github.com/flyw/react-native-tutorial/tree/master
 
 ### 其中App 目录下是项目的源代码
 
 ![image](https://github.com/flyw/react-native-tutorial/raw/master/wiki/images/boilerplate-app-tree.png)
 
-http://git.joydata.com/base/react-native-tutorial/tree/master/App
+https://github.com/flyw/react-native-tutorial/tree/master/App
 
 ### App/Containers 下面是项目的主要功能和页面
 
 ![image](https://github.com/flyw/react-native-tutorial/raw/master/wiki/images/boilerplate-container-tree.png)
 
-http://git.joydata.com/base/react-native-tutorial/tree/master/App/Containers
+https://github.com/flyw/react-native-tutorial/tree/master/App/Containers
 
 > 容器文件夹
 
