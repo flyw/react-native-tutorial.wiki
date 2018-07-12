@@ -37,7 +37,7 @@ import styles from './Styles/LoginScreenStyle'
 
 组件主体，其中 render() 方法中包含了View 的内容
 
-```ts+xml
+```JSX
 class LoginScreen extends Component {
   render () {
     return (
